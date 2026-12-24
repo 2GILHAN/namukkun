@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>천마와 나무꾼</title>
+<meta name="robots" content="noindex">
+<meta name="claude:search" content="무협 웹소설 「천마와 나무꾼」을 한 화씩 읽는 페이지입니다. 눈 덮인 산과 처마에 매단 곶감 그림 아래 차례가 있고, 화를 고르면 글이 열립니다. 휴대전화에서 한 손으로 넘길 수 있게 아래에 이동 막대가 있고, 글자 크기와 줄 간격과 배경을 바꿀 수 있으며 읽던 자리를 기억합니다. 웹소설 뷰어, 연재 페이지, 전자책과 비슷합니다.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Song+Myung&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#161a1c);--ink:light-dark(#1f2426,#dcdfdd);--soft:light-dark(#5c6668,#98a3a4);--line:light-dark(#d9dedf,#30383b);--kaki:light-dark(#b8400f,#f0854c);
+--sky1:light-dark(#8fa9b3,#0f1719);--sky2:light-dark(#e6ddd3,#2f4044);--far:light-dark(#c3ced1,#33464b);--mid:light-dark(#93a6ac,#243439);--near:light-dark(#5d747b,#182529);--snow:light-dark(#fff,#161a1c);--wood:light-dark(#3a2a22,#0b0d0e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Gowun Batang","Nanum Myeongjo","AppleMyungjo",Batang,serif;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}
+h1,h2{font-family:"Song Myung","Gowun Batang",Batang,serif;font-weight:400;line-height:1.15;margin:0}
+button,a{font:inherit;color:inherit}button{background:none;border:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--kaki);outline-offset:2px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<main id="home">
+<style>
+#pic{display:block;width:100%;height:clamp(260px,46vh,460px)}
+.w{max-width:960px;margin:auto;padding:0 max(5vw,16px)}
+.head{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:end;justify-content:space-between;padding-block:8px 36px}
+.head h1{font-size:clamp(38px,8vw,60px)}.head p{margin:12px 0 0;max-width:34em;color:var(--soft)}
+.go{display:inline-flex;align-items:center;min-height:48px;padding:6px 24px;background:var(--kaki);color:light-dark(#fff,#161a1c);text-decoration:none;font-weight:700}
+</style>
+<svg id="pic" viewBox="0 0 1200 460" preserveAspectRatio="xMidYMax slice" role="img" aria-label="눈 덮인 산길을 걷는 노인과 아이, 처마에 매단 곶감">
+<defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--sky1)"/><stop offset="1" style="stop-color:var(--sky2)"/></linearGradient></defs>
+<rect width="1200" height="460" fill="url(#s)"/>
+<path fill="var(--far)" d="M0 260C90 220 150 150 230 170S340 90 430 110 560 210 650 180 800 80 890 120 1050 220 1200 150V460H0Z"/>
+<path fill="var(--mid)" d="M0 320C120 260 200 250 310 270S470 200 590 240 760 300 870 250 1060 220 1200 280V460H0Z"/>
+<path fill="var(--near)" d="M0 350C140 330 230 350 360 340S600 300 720 335 960 350 1200 325V460H0Z"/>
+<g fill="var(--near)" id="trees"></g>
+<path fill="var(--snow)" d="M0 385C180 350 330 392 520 378S860 345 1200 392V460H0Z"/>
+<g fill="var(--wood)">
+<path d="M690 372c-1-18 1-32 9-38-5-3-5-13 2-14 8-1 11 7 7 12 10 5 11 20 10 40l-7 1-3-16-4 16Z"/><path d="M688 340l-9 35 2 1 10-34Z"/>
+<path d="M742 374c-1-14 0-22 5-26-4-3-3-10 3-10s8 6 4 10c6 4 6 14 6 26l-6 0-2-11-4 11Z"/><path d="M755 328l14 1 3 34-10 0ZM757 320l3 0 6 46-3 1Z"/>
+</g>
+<g fill="none" stroke="var(--mid)" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 15"><path d="M680 380C600 392 520 388 400 410S250 440 180 470"/><path d="M738 382C650 400 560 398 430 422S290 450 230 474"/></g>
+<path fill="var(--wood)" d="M0 0H1200V20C1130 34 1080 26 1000 36H0Z"/><path fill="var(--snow)" d="M0 0H1200V8C1000 20 700 6 420 14S120 8 0 16Z"/>
+<g id="kaki"></g>
+</svg>
+<div class="w">
+<div class="head"><div><h1>천마와 나무꾼</h1><p>기억을 잃어 가는 천마가 요양길에 습격을 당하고, 산골의 나무꾼 아이가 그를 집으로 데려온다.</p></div><a class="go" id="go" href="#ch-1">1화부터 읽기</a></div>
+<style>
+#list{list-style:none;margin:0 0 72px;padding:0;border-top:2px solid var(--ink);columns:2 300px;column-gap:48px}
+#list li{break-inside:avoid;border-bottom:1px solid var(--line)}
+#list a{display:flex;gap:14px;align-items:center;min-height:52px;text-decoration:none;padding:4px 0}
+#list a:hover b{color:var(--kaki)}#list span{flex:none;width:3.2em;color:var(--soft)}#list b{font-weight:400;font-size:18px}#list i{margin-left:auto;font-style:normal;font-size:14px;color:var(--kaki)}
+</style>
+<ol id="list"></ol>
+</div>
+</main>
+<article id="read" hidden>
+<style>
+.top{position:fixed;inset:0 0 auto;z-index:2;background:var(--bg);padding-top:env(safe-area-inset-top,0px);pointer-events:none}
+#fill{height:3px;width:0;background:var(--kaki);margin:0}
+.dock{position:fixed;inset:auto 0 0;z-index:3;background:var(--bg);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px);transition:transform .2s}
+.dock.off{transform:translateY(105%)}
+.dock div{max-width:560px;margin:auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.dock a,.dock button{min-height:58px;display:grid;place-content:center;justify-items:center;gap:3px;text-decoration:none;font-size:13px;line-height:1.2;padding:0}
+.dock svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.dock [aria-disabled=true]{opacity:.3;pointer-events:none}
+dialog{border:0;padding:0;margin:auto auto 0;width:100%;max-width:560px;max-height:78dvh;background:var(--bg);color:var(--ink);overflow:auto;padding-bottom:env(safe-area-inset-bottom,0px);overscroll-behavior:contain}
+dialog::backdrop{background:#0008}
+dialog header{position:sticky;top:0;background:var(--bg);display:flex;justify-content:space-between;align-items:center;padding:8px 8px 8px 22px;border-bottom:1px solid var(--line);font-weight:700}
+dialog header button{min-width:64px;min-height:44px;color:var(--kaki)}
+#tl{list-style:none;margin:0;padding:0 22px 16px}#tl a{display:flex;gap:12px;align-items:center;min-height:50px;border-bottom:1px solid var(--line);text-decoration:none}#tl span{flex:none;width:3.2em;color:var(--soft)}#tl [aria-current] b{color:var(--kaki)}#tl b{font-weight:400}
+.set{padding:8px 22px 24px}.set fieldset{border:0;padding:0;margin:18px 0 0}.set legend{padding:0 0 8px;color:var(--soft);font-size:15px}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--line)}.seg button,.seg output{min-height:48px;display:grid;place-items:center;border-right:1px solid var(--line)}.seg>:last-child{border:0}.seg [aria-pressed=true]{background:var(--ink);color:var(--bg)}.seg button:disabled{opacity:.3}
+.txt{max-width:38em;margin:auto;padding:calc(48px + env(safe-area-inset-top,0px)) 22px 40px;font-size:var(--fs,18px);line-height:var(--lh,1.95)}
+.txt h2{font-size:clamp(32px,7vw,46px);margin:0 0 1.2em}.txt h2 small{display:block;font:400 17px/1.6 "Gowun Batang",serif;color:var(--kaki);margin-bottom:8px}
+.txt p{margin:0 0 1.05em}.txt .brk{text-align:center;color:var(--kaki);margin:2.4em 0;font-size:.7em}
+.nav{max-width:760px;margin:auto;padding:8px 22px calc(110px + env(safe-area-inset-bottom,0px));display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.nav a{min-height:72px;padding:12px 18px;border:1px solid var(--line);text-decoration:none;display:grid;align-content:center}
+.nav a small{color:var(--soft);font-size:14px}.nav #next{text-align:right;background:var(--kaki);border-color:var(--kaki);color:light-dark(#fff,#161a1c)}.nav #next small{color:inherit}
+</style>
+<div class="top"><p id="fill"></p></div>
+<div class="txt"><h2 id="ttl" tabindex="-1" style="outline:0"></h2><div id="body"></div></div>
+<nav class="nav" aria-label="화 이동"><a id="prev"></a><a id="next"></a></nav>
+<div class="dock" id="dock"><div>
+<a id="dp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>이전 화</a>
+<button id="bt"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6h14M5 12h14M5 18h14"/></svg>차례</button>
+<button id="bs"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19L8.500 6 14 19M5 14.500h7M15.500 19l3-8 3 8M16.500 16.500h4"/></svg>보기 설정</button>
+<a id="dn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>다음 화</a>
+</div></div>
+<dialog id="dt" aria-label="차례"><header>차례<button data-x>닫기</button></header><ol id="tl"></ol><p style="margin:0;padding:0 22px 22px"><a href="#home">첫 화면으로</a></p></dialog>
+<dialog id="ds" aria-label="보기 설정"><header>보기 설정<button data-x>닫기</button></header><div class="set">
+<fieldset style="margin-top:8px"><legend>글자 크기</legend><div class="seg"><button id="sm" aria-label="글자 작게">작게</button><output id="fo"></output><button id="lg" aria-label="글자 크게">크게</button></div></fieldset>
+<fieldset><legend>줄 간격</legend><div class="seg" id="lh"><button data-v="1.7">좁게</button><button data-v="1.95">보통</button><button data-v="2.25">넓게</button></div></fieldset>
+<fieldset><legend>배경</legend><div class="seg" id="bgs"><button data-v="light">밝게</button><button data-v="paper">종이</button><button data-v="dark">어둡게</button></div></fieldset>
+</div></dialog>
+</article>
+<script>
+{
+const $=i=>document.getElementById(i),get=k=>{try{return localStorage.getItem(k)}catch{return null}},set=(k,v)=>{try{localStorage.setItem(k,v)}catch{}};
+const file=n=>`story/${String(n).padStart(3,'0')}.txt`,memo={};
+let list=[],cur=0,ready=0;
+$('trees').innerHTML=[40,85,130,900,950,1010,1070,1130,1175].map((x,i)=>{const h=70+i*37%50,y=375;return `<path d="M${x} ${y-h}l${h*.24} ${h*.5}h-${h*.1}l${h*.18} ${h*.5}h-${h*.64}l${h*.18}-${h*.5}h-${h*.1}Z"/>`}).join('');
+$('kaki').innerHTML=[330,420,505,860,940].map((x,i)=>{let y=26,o=`<path d="M${x} 20V${y+[5,4,6,5,3][i]*34}" stroke="var(--wood)" stroke-width="2.5"/>`;for(let k=0;k<[5,4,6,5,3][i];k++){const c=y+22+k*34;o+=`<path fill="var(--kaki)" d="M${x-13} ${c-6}C${x-14} ${c+12} ${x-3} ${c+17} ${x} ${c+18}C${x+4} ${c+17} ${x+14} ${c+11} ${x+13} ${c-6}C${x+8} ${c-12} ${x-8} ${c-12} ${x-13} ${c-6}Z"/><path fill="#fff" opacity=".28" d="M${x-9} ${c-4}c-1 8 2 13 5 15 0-6-2-11-1-16Z"/><path fill="var(--wood)" d="M${x-8} ${c-8}l8-4 8 4-8 4Z"/>`}return o}).join('');
+const load=n=>memo[n]??=fetch(file(n)).then(r=>{if(!r.ok)throw 0;return r.text()}).catch(e=>{delete memo[n];throw e});
+const quote=s=>{let o=false;return s.replace(/"/g,()=>(o=!o)?'“':'”')};
+function home(){cur=0;$('read').hidden=true;$('home').hidden=false;document.title='천마와 나무꾼';
+ const last=+get('novel-last');const ol=$('list');ol.replaceChildren(...list.map(c=>{const li=document.createElement('li'),a=document.createElement('a'),s=document.createElement('span'),b=document.createElement('b');a.href='#ch-'+c.n;s.textContent=c.n+'화';b.textContent=c.t;a.append(s,b);if(c.n===last){const i=document.createElement('i');i.textContent='읽던 곳';a.append(i)}li.append(a);return li}));
+ if(list.some(c=>c.n===last)){$('go').href='#ch-'+last;$('go').textContent=last+'화 이어 읽기'}}
+function link(a,c,w){a.style.visibility=c||w?'visible':'hidden';a.href=c?'#ch-'+c.n:'#home';const s=document.createElement('small'),b=document.createElement('span');s.textContent=c?(a.id==='next'?'다음 화':'이전 화'):'여기까지 나왔습니다';b.textContent=c?`${c.n}화. ${c.t}`:'차례로 돌아가기';a.replaceChildren(s,b)}
+async function open(n){const i=list.findIndex(c=>c.n===n),c=list[i];if(!c)return home();cur=n;ready=0;
+ $('home').hidden=true;$('read').hidden=false;document.title=`${n}화. ${c.t}`;const s=document.createElement('small');s.textContent=n+'화';$('ttl').replaceChildren(s,c.t);
+ link($('prev'),list[i-1]);link($('next'),list[i+1],true);for(const [k,x] of [['dp',list[i-1]],['dn',list[i+1]]]){$(k).setAttribute('aria-disabled',!x);x?$(k).href='#ch-'+x.n:$(k).removeAttribute('href')}$('body').textContent='불러오는 중입니다.';scrollTo(0,0);
+ try{const t=await load(n);if(cur!==n)return;$('body').replaceChildren(...t.trim().split(/\n\s*\n/).map(x=>{const p=document.createElement('p');p.textContent=quote(x);if(x==='◆')p.className='brk';return p}));$('ttl').focus({preventScroll:true});
+ let pos=[];try{pos=JSON.parse(get('novel-pos'))||[]}catch{}await(document.fonts?.ready);if(cur!==n)return;const back=pos[0]===n&&pos[1]<.98?pos[1]:0;scrollTo(0,back*(R.scrollHeight-innerHeight));y0=scrollY;ready=n;set('novel-last',n);$('dock').classList.remove('off');bar();if(list[i+1])load(list[i+1].n).catch(()=>{})}
+ catch{if(cur===n)$('body').textContent='글을 불러오지 못했습니다. 페이지를 새로 고쳐 주세요.'}}
+const route=()=>{const m=location.hash.match(/^#ch-(\d+)$/);if(m)open(+m[1]);else{home();scrollTo(0,0)}};
+const R=document.documentElement;let y0=0,tm;
+const bar=()=>{const m=R.scrollHeight-innerHeight,y=scrollY;$('fill').style.width=Math.min(100,y/Math.max(1,m)*100)+'%';
+ if(!cur)return;if(y<80||y>m-160||y<y0-12)$('dock').classList.remove('off');else if(y>y0+6)$('dock').classList.add('off');if(Math.abs(y-y0)>6)y0=y;
+ clearTimeout(tm);const n=cur;tm=setTimeout(()=>{if(ready===n&&cur===n)set('novel-pos',JSON.stringify([n,m>0?scrollY/m:0]))},250)};
+let fs=+get('novel-size')||18;const size=d=>{const k=place();fs=Math.max(15,Math.min(28,fs+d));$('read').style.setProperty('--fs',fs+'px');$('fo').textContent=fs;$('sm').disabled=fs<=15;$('lg').disabled=fs>=28;if(d){set('novel-size',fs);k()}};
+function place(){const m=R.scrollHeight-innerHeight,q=m>0?scrollY/m:0;return()=>{scrollTo(0,q*(R.scrollHeight-innerHeight));y0=scrollY}}
+const mark=(id,v)=>$(id).querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));
+const lh=v=>{const k=place();$('read').style.setProperty('--lh',v);mark('lh',v);k()};
+const bg=v=>{const s=R.style;if(!v){mark('bgs','');return}s.colorScheme=v==='dark'?'dark':'light';v==='paper'?(s.setProperty('--bg','#f2ead9'),s.setProperty('--snow','#f2ead9'),s.setProperty('--line','#d9ceb8')):['--bg','--snow','--line'].forEach(p=>s.removeProperty(p));mark('bgs',v)};
+size(0);lh(get('novel-lh')||'1.95');bg(get('novel-bg'));
+$('sm').onclick=()=>size(-1);$('lg').onclick=()=>size(1);
+$('lh').onclick=e=>{const v=e.target.dataset.v;if(v){lh(v);set('novel-lh',v)}};
+$('bgs').onclick=e=>{const v=e.target.dataset.v;if(v){bg(v);set('novel-bg',v)}};
+$('bs').onclick=()=>$('ds').showModal();
+$('bt').onclick=()=>{$('tl').replaceChildren(...list.map(c=>{const li=document.createElement('li'),a=document.createElement('a'),s=document.createElement('span'),b=document.createElement('b');a.href='#ch-'+c.n;s.textContent=c.n+'화';b.textContent=c.t;if(c.n===cur)a.setAttribute('aria-current','page');a.append(s,b);li.append(a);return li}));$('dt').showModal();$('tl').querySelector('[aria-current]')?.scrollIntoView({block:'center'})};
+document.querySelectorAll('dialog').forEach(d=>{d.onclose=()=>$('dock').classList.remove('off')});
+document.querySelectorAll('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d||e.target.closest('[data-x],a'))d.close()}));
+$('body').addEventListener('click',()=>{if(!String(getSelection()))$('dock').classList.toggle('off')});
+addEventListener('scroll',bar,{passive:true});addEventListener('hashchange',route);
+fetch('story/chapters.json').then(r=>r.json()).then(j=>{list=j;route()}).catch(()=>{$('list').textContent='차례를 불러오지 못했습니다. 페이지를 새로 고쳐 주세요.'});
+}
+</script></body></html>
