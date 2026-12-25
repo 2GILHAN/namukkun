@@ -98,7 +98,7 @@ const file=n=>`story/${String(n).padStart(3,'0')}.txt`,memo={};
 let list=[],cur=0,ready=0;
 $('trees').innerHTML=[40,85,130,900,950,1010,1070,1130,1175].map((x,i)=>{const h=70+i*37%50,y=375;return `<path d="M${x} ${y-h}l${h*.24} ${h*.5}h-${h*.1}l${h*.18} ${h*.5}h-${h*.64}l${h*.18}-${h*.5}h-${h*.1}Z"/>`}).join('');
 $('kaki').innerHTML=[330,420,505,860,940].map((x,i)=>{let y=26,o=`<path d="M${x} 20V${y+[5,4,6,5,3][i]*34}" stroke="var(--wood)" stroke-width="2.5"/>`;for(let k=0;k<[5,4,6,5,3][i];k++){const c=y+22+k*34;o+=`<path fill="var(--kaki)" d="M${x-13} ${c-6}C${x-14} ${c+12} ${x-3} ${c+17} ${x} ${c+18}C${x+4} ${c+17} ${x+14} ${c+11} ${x+13} ${c-6}C${x+8} ${c-12} ${x-8} ${c-12} ${x-13} ${c-6}Z"/><path fill="#fff" opacity=".28" d="M${x-9} ${c-4}c-1 8 2 13 5 15 0-6-2-11-1-16Z"/><path fill="var(--wood)" d="M${x-8} ${c-8}l8-4 8 4-8 4Z"/>`}return o}).join('');
-const load=n=>memo[n]??=fetch(file(n)).then(r=>{if(!r.ok)throw 0;return r.text()}).catch(e=>{delete memo[n];throw e});
+const load=n=>memo[n]??=fetch(file(n),{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.text()}).catch(e=>{delete memo[n];throw e});
 const quote=s=>{let o=false;return s.replace(/"/g,()=>(o=!o)?'“':'”')};
 function home(){cur=0;$('read').hidden=true;$('home').hidden=false;document.title='천마와 나무꾼';
  const last=+get('novel-last');const ol=$('list');ol.replaceChildren(...list.map(c=>{const li=document.createElement('li'),a=document.createElement('a'),s=document.createElement('span'),b=document.createElement('b');a.href='#ch-'+c.n;s.textContent=c.n+'화';b.textContent=c.t;a.append(s,b);if(c.n===last){const i=document.createElement('i');i.textContent='읽던 곳';a.append(i)}li.append(a);return li}));
@@ -130,6 +130,6 @@ document.querySelectorAll('dialog').forEach(d=>{d.onclose=()=>$('dock').classLis
 document.querySelectorAll('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d||e.target.closest('[data-x],a'))d.close()}));
 $('body').addEventListener('click',()=>{if(!String(getSelection()))$('dock').classList.toggle('off')});
 addEventListener('scroll',bar,{passive:true});addEventListener('hashchange',route);
-fetch('story/chapters.json').then(r=>r.json()).then(j=>{list=j;route()}).catch(()=>{$('list').textContent='차례를 불러오지 못했습니다. 페이지를 새로 고쳐 주세요.'});
+fetch('story/chapters.json',{cache:'no-cache'}).then(r=>r.json()).then(j=>{list=j;route()}).catch(()=>{$('list').textContent='차례를 불러오지 못했습니다. 페이지를 새로 고쳐 주세요.'});
 }
 </script></body></html>
